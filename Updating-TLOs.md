@@ -72,7 +72,7 @@ formatted_date = datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S.%f')
 data = {
     'action' : 'ticket_add',
     'ticket' : {
-        'ticket_number' : '11'
+        'ticket_number' : '11',
         'date': formatted_date
     }
 }
