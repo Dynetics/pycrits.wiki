@@ -1,6 +1,6 @@
 ## Adding TLOs via Pycrits - Basic
 
-The first step in adding a TLO (Top Level Object) to CRITs via Pycrits is correctly providing Pycrits with correctly-privileged API information (see [Providing Credentials to Pycrits](http://www.google.com )). Pycrits will not work without this. Credentials can either be provided at the beginning of program execution or stored in environment variables. For this example, lets assume they've been correctly stored in an environment variable.
+The first step in adding a TLO (Top Level Object) to CRITs via Pycrits is correctly providing Pycrits with correctly-privileged API information (see [Providing Credentials to Pycrits](https://github.com/Dynetics/pycrits/wiki/Providing-Credentials-to-Pycrits)). Pycrits will not work without this. Credentials can either be provided at the beginning of program execution or stored in environment variables. For this example, lets assume they've been correctly stored in an environment variable.
 
 Lets start by importing Pycrits for use with our program
 ```
