@@ -104,7 +104,7 @@ response = raw.new(params=params, file='/home/foo/bar/new.json')
 ```
 
 
-### Advanced Error Handling
+### Error Handling
 Since Pycrits currently doesn't provide much error handling on more complex functions, (ex. when files should be uploaded), its important to adhere to the standards listed in the comments of each TLO file. If Pycrits doesn't throw any errors, its still important to check what's actually returned (var "response" in this case) as the Authenticated API can return errors (in json format) that Pycrits may not be checking for. Don't assume that, because a request went through without error from Pycrits, data has actually been successfully uploaded to CRITs. Always check the response var for the message, an http code, etc. A detailed description of what this response var may contain can be found on the Authenticated API's documentation. (https://github.com/crits/crits/wiki/Authenticated-API#updating-tlos-through-the-api-using-patch)
 
 
