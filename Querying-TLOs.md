@@ -127,6 +127,8 @@ For those that prefer to specify their own parameters and bypass the majority of
 ### Request-related Parameters
 Parameters "retries" (expecting integer), 'headers' (expecting dict), 'proxies' (expecting dict), and 'verify' (expecting bool) can all be manipulated in your call to .objects(). These fields are, by default, none/false. 
 
+### Downloading Files
+Pycrits does not currently support downloading files. This is a functionality that will be added in the near future.
 
 
 
