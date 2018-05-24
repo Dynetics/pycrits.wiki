@@ -7,7 +7,7 @@ Before usage of any of the features outlined in this wiki, Pycrits must be prope
 
 ### Installing via PIP:
 ```
-Not yet implemented
+pip install pycrits
 ```
 
 ### Installing via setup.py:
