@@ -2,8 +2,8 @@
 Before usage of any of the features outlined in this wiki, Pycrits must be properly installed using one of the methods below. Pycrits requires Python to be installed prior to installation. 
 
 ### Pycrits supports two different installation methods:
-1. Installing via PIP
-2. Installing via setup.py
+1. Installation via PIP
+2. Installation via setup.py
 
 ### Installing via PIP:
 ```
